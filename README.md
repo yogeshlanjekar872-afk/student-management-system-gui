@@ -1,57 +1,44 @@
 # Student Management System 🎓
 
-A web-based Student Management System developed using Python, Bottle Framework and SQLite.
+A desktop-based Student Management System developed using Python, Tkinter and SQLite.
 
 ## About the Project
 
-The Student Management System is a web application designed to manage student information through a user-friendly interface.
+The Student Management System is a GUI-based desktop application designed to manage student records through a user-friendly interface.
 
-It uses Python for backend development and SQLite for database management.
+It uses SQLite to store student information.
 
 ## Technology Stack
 
 - Python
-- Bottle Framework
+- Tkinter
 - SQLite Database
 - SQL
-- HTML
-- CSS
-- JavaScript
 
 ## Features
 
 - Add new student records.
 - View student information.
-- Update existing student records.
+- Update existing student details.
 - Delete student records.
-- Validate user inputs.
+- Validate student inputs.
 - Store student information in an SQLite database.
-- Display student records in a structured table.
+- Display student records using Tkinter Treeview.
 
 ## Learning Outcomes
 
-- Building web applications using Bottle.
+- Building desktop applications using Tkinter.
+- Working with Entry and Treeview widgets.
 - Connecting Python applications with SQLite.
 - Performing database operations using SQL.
-- Handling GET and POST requests.
-- Implementing form validation using JavaScript.
-- Integrating frontend and backend technologies.
-
-## Live Demo
-
-https://smsapp2626.pythonanywhere.com/
+- Handling GUI events and user inputs.
+- Implementing data validation.
 
 ## How to Run
 
 1. Install Python.
-2. Install Bottle:
-
-```bash
-pip install bottle
-```
-
-3. Download the repository.
-4. Run the main Python file:
+2. Download the repository.
+3. Run the Python file:
 
 ```bash
 python your_file_name.py
